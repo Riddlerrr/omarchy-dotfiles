@@ -2,6 +2,8 @@
 set -euo pipefail
 
 omarchy update
+mise upgrade --bump
 flatpak update -y
 pi update --extensions
 omarchy plugin update
+

@@ -10,7 +10,7 @@
     onboard_profiles, report_rate, backlight_level, backlight_duration_hands_out, backlight_duration_hands_in, backlight_duration_powered, multiplatform,
     gesture2-gestures, gesture2-divert, gesture2-params, scroll-ratchet-torque]
   _battery: 4100
-  _config_cookie: [179, 0]
+  _config_cookie: [113, 34]
   _modelId: B03400000000
   _sensitive: {change-host: false, divert-keys: true, hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore, reprogrammable-keys: ignore,
     scroll-ratchet: false, thumb-scroll-invert: true}
@@ -39,5 +39,6 @@
     headset-ai-nr-level, headset-sidetone, headset-mic-gain, headset-mix-balance, headset-auto-sleep, headset-onboard-eq, headset-eq-active-preset, headset-advanced-eq,
     headset_led_control, headset-onboard-effect, headset_per_zone_lighting, headset-signature-startup, headset-signature-shutdown, headset-signature-passive,
     logivoice-nr-state, logivoice-ng-state, logivoice-comp-state, logivoice-deesser-state, logivoice-depopper-state, logivoice-limiter-state, logivoice-hpf-state]
+  _sensitive: {hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore}
   _unitId: 0A0A0000
   backlight: 0
