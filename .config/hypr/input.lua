@@ -64,5 +64,5 @@ hl.device({
 	kb_options = "compose:caps,altwin:swap_alt_win,grp:shifts_toggle",
 })
 
-hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
+-- Keep the scratchpad pinch alongside Omarchy's default swipes.
 hl.gesture({ fingers = 4, direction = "pinch", action = "special", workspace_name = "scratchpad" })
