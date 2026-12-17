@@ -5,6 +5,10 @@ export PAPERCLIP_HOME="${PAPERCLIP_HOME:-/home/sergei/workspace/homelab/papercli
 [[ $- != *i* ]] && return
 
 export PI_CLIPBOARD_OSC52=1
+# Let Codex forward /copy to the attached Herdr window.
+if [[ -n ${HC_TERMINAL_ID:-} ]]; then
+  export HERDR_ENV=1
+fi
 
 if [[ "$TERM_PROGRAM" == "vscode" ]]; then
   return
